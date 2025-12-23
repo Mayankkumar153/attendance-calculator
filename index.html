@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>By Mayank Kumar</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Animation CSS -->
+  <link rel="stylesheet" href="css/animations.css">
+
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      background: linear-gradient(135deg, #0f2027, #203a43, #2c5364);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      color: white;
+      font-family: "Poppins", sans-serif;
+      overflow: hidden;
+    }
+
+    .splash {
+      text-align: center;
+      animation: fadeIn 1.5s ease forwards;
+    }
+
+    .splash h1 {
+      font-size: 2.8rem;
+      color: #ffd369;
+      animation: slideUp 1.5s ease forwards;
+    }
+
+    .splash p {
+      margin-top: 12px;
+      font-size: 1.1rem;
+      opacity: 0;
+      animation: fadeIn 1s ease forwards;
+      animation-delay: 1.2s;
+    }
+
+    @keyframes slideUp {
+      from { transform: translateY(30px); opacity: 0; }
+      to { transform: translateY(0); opacity: 1; }
+    }
+
+    @keyframes fadeIn {
+      from { opacity: 0; }
+      to { opacity: 1; }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="splash">
+    <h1>BY MAYANK KUMAR</h1>
+    <p>Class 8 D · Saraswati Vidya Mandir, Munger</p>
+  </div>
+
+  <!-- AUTO REDIRECT -->
+  <script>
+    setTimeout(() => {
+      window.location.href = "app.html";
+    }, 3000); // 3 seconds
+  </script>
+
+</body>
+</html>
